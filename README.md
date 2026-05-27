@@ -1,30 +1,52 @@
-# Math Practice App 🧮
+# Math Practice App
 
-A cross-platform mobile application built with Flutter to help users enhance their mental math skills and calculate faster through interactive practice sessions.
+A Flutter-based mathematics learning application designed to help users practice mathematical problems with an interactive and user-friendly interface.
 
-## 🚀 Features
+---
 
-* **Core Operations:** Practice fundamental arithmetic including addition, subtraction, multiplication, and division.
-* **Interactive UI:** A clean, intuitive user interface designed for a seamless, distraction-free learning experience.
-* **Cross-Platform:** Single codebase supporting both Android and iOS deployments seamlessly.
-* **Responsive Design:** Adapts smoothly to different screen sizes and orientations.
+## Features
 
-## 🛠 Tech Stack
+- Simple and clean UI
+- Practice math problems
+- Responsive Flutter design
+- Fast performance
+- Beginner-friendly educational app
 
-* **Framework:** [Flutter](https://flutter.dev/)
-* **Language:** [Dart](https://dart.dev/)
+---
 
-## ⚙️ Getting Started
+## Technologies Used
 
-To get a local copy up and running on your machine, follow these simple steps.
+- Flutter
+- Dart
+- Material UI
 
-### Prerequisites
+---
 
-Make sure you have the Flutter SDK installed on your system. If not, follow the official installation guide:
-[Install Flutter](https://docs.flutter.dev/get-started/install)
+## Project Structure
 
-### Installation
+lib/
+├── screens/
+├── widgets/
+├── models/
+├── services/
 
-1. Clone the repository
+---
+
+
+
+## App Screenshots
+
+<p align="center">
+  <img src="assets/screenshots/Screenshot_20260527_110414.jpg" width="250"/>
+  <img src="assets/screenshots/Screenshot_20260527_110448.jpg" width="250"/>
+  <img src="assets/screenshots/Screenshot_20260527_110458.jpg" width="250"/>
+  <img src="assets/screenshots/Screenshot_20260527_110513.jpg" width="250"/>
+</p>
+
+## Installation
+
 ```bash
-   git clone [https://github.com/Ajaj07/math_prectice_app.git](https://github.com/Ajaj07/math_prectice_app.git)
+git clone https://github.com/Ajaj07/math_prectice_app.git
+cd math_prectice_app
+flutter pub get
+flutter run
